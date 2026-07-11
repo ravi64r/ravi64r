@@ -1,6 +1,6 @@
 # Hi, I'm Ravi 👋
 
-🎓 2nd year B.Tech Informaton Technology student | Ahmedabad, India
+🎓 3rd year B.Tech Informaton Technology student | Ahmedabad, India
 🤖 Passionate about **Data Science, ML & Computer Vision**
 📊 Interests: Data Visualization, Predictive Analytics, Applied ML
 🔧 Currently building: **Inventory Intelligence System**

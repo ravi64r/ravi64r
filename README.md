@@ -4,7 +4,7 @@
 🤖 Passionate about **Data Science, ML & Computer Vision**
 📊 Interests: Data Visualization, Predictive Analytics, Applied ML
 🔧 Currently building: **Inventory Intelligence System**
-📚 Learning: DSA, Machine Learning fundamentals, SQL
+📚 Learning: DSA,SQL
 
 ---
 
